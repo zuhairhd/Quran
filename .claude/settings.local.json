@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd /c/dev/Quran/quran && flutter pub get 2>&1)",
+      "Bash(cd /c/dev/Quran/quran && flutter analyze 2>&1)",
+      "Bash(cd /c/dev/Quran/quran && flutter run 2>&1)",
+      "Bash(cd /c/dev/Quran/quran && flutter devices 2>&1)",
+      "Bash(cd /c/dev/Quran/quran && flutter run -d emulator-5554 2>&1)",
+      "Bash(grep Android SDK:*)",
+      "Bash(\"$ADB\":*)",
+      "Bash(head:*)",
+      "Bash(grep:*)",
+      "Bash(cd /c/dev/Quran/quran && flutter run -d windows 2>&1)",
+      "Bash(cd /c/dev/Quran/quran && flutter clean 2>&1)",
+      "Bash(grep just_audio:*)",
+      "Bash(taskkill /F /IM quran.exe 2>&1 && sleep 1 && cd /c/dev/Quran/quran && flutter run -d windows 2>&1)",
+      "Bash(cmd:*)",
+      "Bash(powershell:*)"
+    ]
+  }
+}
